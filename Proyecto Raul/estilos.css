@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgba(243, 233, 219, 0.481);
+    color: #cb9c5a;
+}
+header{
+    background-color: white;
+    border-bottom: 1px solid #e2d5c3;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.nave{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dos{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.logo{
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex;
+}
+
+.titulo span{
+    color: rgb(120, 80, 0);
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.menu a {
+  text-decoration: none;
+  color: rgb(120, 80, 0);
+  font-weight: 600;
+}
+.menu a:hover {
+  color: #cb9c5a;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+.menu a:hover, .menu a:active{
+    background-color: #cb9c5a;
+    color: white;
+}
+.contenedores{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+.f1 {
+ position: relative;
+  max-width: 950px;
+  margin: 0 auto 3rem;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+}
+.i1{
+  display: block;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  opacity: 60%;
+}
+.text{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+.f1 h2{
+  color: rgb(120, 80, 0);
+  font-size: 2.3rem;
+  margin-bottom: 0.8rem;
+}
+.f1 p{
+  color:rgb(73, 56, 23);
+  text-align: center;
+  font-size: 1.1rem;
+}
+.b1{
+  display: inline-block;
+  margin-top: 1.2rem;
+  background-color: #cb9c5a;
+  color: white;
+  padding: 0.85rem 1.8rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+.b1:hover {
+  background-color: rgb(120, 80, 0);
+}
+.t1{
+  color: rgb(120, 80, 0);
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 0.8rem;
+}
+.s1{
+  color: rgb(120, 80, 0);
+  text-align: center;
+  font-size: 1.1rem;
+}
+.cuadros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.sec h3,
+.sec2 h3,
+.sec3 h3 {
+  color: rgb(120, 80, 0);
+}
+.sec p,
+.sec2 p,
+.sec3 p {
+  color: #946a2f;
+}
+.sec,
+.sec2,
+.sec3 {
+  background-color: #ffffff;
+  border: 1px solid #e2d5c3;
+  border-radius: 12px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 12px rgba(74, 53, 37, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+
+footer {
+  background-color: rgb(120, 80, 0);
+  color: white;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  margin-top: 4rem;
+}
+footer p {
+  font-size: 0.95rem;
+}
+.c1{
+    display: inline-block;
+  background-color: #cb9c5a;
+  color: rgb(120, 80, 0);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  margin-bottom: 0.8rem;
+  width: fit-content;
+}
+.precio{
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #cb9c5a;
+  margin: 0.8rem 0 1.2rem;
+}
+.precio span{
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: rgb(120, 80, 0);
+}
+.tabla{
+  overflow-x: auto;
+  margin-top: 3rem;
+  background:white;
+  border-radius: 12px;
+  border: 1px solid white;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+th, td {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #e2d5c3;
+  color: #4a3525;
+}
+
+th {
+  background-color: #cb9c5a;
+  color: white;
+}
+
+.contacto{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  align-items: start;
+}
+.formulario {
+  background-color: rgb(73, 56, 23);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid white;
+}
+.campo{
+  margin-bottom: 1.2rem;
+}
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid white;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: white;
+}
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: 2px solid white;
+  background-color: white;
+}
+.celular{
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.celular h3 {
+  margin-bottom: 1rem;
+}
+
+.info{
+  margin-bottom: 1.2rem;
+}
